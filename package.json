@@ -48,7 +48,7 @@
     "fabric": "7.4.0",
     "html2canvas": "1.4.1",
     "logrocket": "12.5.0",
-    "sweetalert2": "11.26.27",
+    "sweetalert2": "11.26.28",
     "tippy.js": "6.3.7"
   },
   "devDependencies": {
