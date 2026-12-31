@@ -55,7 +55,7 @@
     "@fullhuman/postcss-purgecss": "9.1.0",
     "autoprefixer": "10.7.1",
     "cross-env": "10.1.0",
-    "cssnano": "10.2.0",
+    "cssnano": "10.3.0",
     "cz-git": "1.14.2",
     "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
